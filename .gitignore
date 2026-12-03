@@ -1,0 +1,12 @@
+# Dependências
+node_modules/
+
+# Evidências de execução
+cypress/screenshots/
+cypress/videos/
+
+# Dados sensíveis e variáveis de ambiente
+cypress.env.json
+.env
+.env.*
+!.env.example
