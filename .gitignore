@@ -10,3 +10,6 @@ cypress.env.json
 .env
 .env.*
 !.env.example
+
+# Relatórios de testes
+reports/
