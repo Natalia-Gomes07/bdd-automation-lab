@@ -15,9 +15,10 @@ Feature: Login
         Then I see the message "Senha inválida."  
 
     Scenario: Login com sucesso
-        Given I am on login screen
+        Given I have a registered user
+        And I am on login screen
         And I fill my credentials
-        When I click on Login 
+        When I click on Login
         Then I see success message
 
     
