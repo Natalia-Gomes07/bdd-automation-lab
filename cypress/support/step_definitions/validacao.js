@@ -9,5 +9,5 @@ When("executo um cenário BDD", () => {
 });
 
 Then("a integração deve funcionar", () => {
-    expect(true).to.equal(true);
+    expect(true).to.equal(false);
 });
