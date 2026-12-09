@@ -1,0 +1,31 @@
+name: Cypress BDD Scheduled
+
+on:
+  schedule:
+    - cron: '0 18 * * 1-5'
+      timezone: 'America/Sao_Paulo'
+  workflow_dispatch:
+
+jobs:
+  cypress:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Run Cypress tests
+        uses: cypress-io/github-action@v7
+        with:
+          record: true
+        env:
+          CYPRESS_RECORD_KEY: ${{ secrets.CYPRESS_RECORD_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Upload Cucumber report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: cucumber-report
+          path: reports/cucumber-report.html
+          retention-days: 30
