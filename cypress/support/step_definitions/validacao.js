@@ -1,13 +1,13 @@
-const { Given, When, Then } = require("@badeball/cypress-cucumber-preprocessor");
+import { Given, When, Then } from "@badeball/cypress-cucumber-preprocessor"
 
-Given("que o ambiente está configurado", () => {
-    cy.log("Ambiente configurado");
-});
+Given("the environment is configured", () => {
+    cy.log("Ambiente configurado")
+})
 
-When("executo um cenário BDD", () => {
-    cy.log("Cenário em execução");
-});
+When("I execute a BDD scenario", () => {
+    cy.log("Cenário em execução")
+})
 
-Then("a integração deve funcionar", () => {
-    expect(true).to.equal(true);
-});
+Then("the integration should work", () => {
+    expect(true).to.equal(true)
+})

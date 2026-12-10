@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-export default{
+export default {
 
     doRegister() {
         cy.get('#btnRegister')
@@ -13,22 +13,22 @@ export default{
             .should('have.text', message)
     },
 
-    fillName(name){
+    fillName(name) {
         cy.get('#user')
             .type(name)
     },
 
-    fillEmail(email){
+    fillEmail(email) {
         cy.get('#email')
             .type(email)
     },
 
-    fillPassword(password){
+    fillPassword(password) {
         cy.get('#password')
             .type(password)
     },
 
-    checkSuccessMessage(name){
+    checkSuccessMessage(name) {
         cy.get('#swal2-title')
             .should('be.visible')
             .should('have.text', 'Cadastro realizado!')

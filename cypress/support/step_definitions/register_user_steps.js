@@ -11,7 +11,7 @@ Given("I am on register screen", () => {
    home_page.accessRegister()    
 })
 
-Given("I fill my datas of register", () => {
+Given("I fill in my registration data", () => {
     userName = faker.person.firstName()
 
     register_user_page.fillName(userName)

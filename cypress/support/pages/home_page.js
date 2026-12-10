@@ -3,17 +3,19 @@
 export default {
     accessLogin() {
         cy.visit('/')
-            .get('#top_header')
+        cy.get('#top_header')
+            .should('be.visible')
 
-            cy.get('.fa-user')
-                .click()
+        cy.get('.fa-user')
+            .click()
     },
 
     accessRegister() {
         cy.visit('/')
-            .get('#top_header')
+        cy.get('#top_header')
+            .should('be.visible')
 
-            cy.get('.fa-lock')
-                .click()
+        cy.get('.fa-lock')
+            .click()
     }
 }

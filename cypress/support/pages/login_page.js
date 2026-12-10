@@ -3,17 +3,18 @@
 export default {
     doLogin() {
         cy.get('#btnLogin')
-           .click()
+            .click()
     }, 
 
     checkErrorMessage(message) {
         cy.get('.invalid_input')
+            .should('be.visible')
             .should('have.text', message)
     },
 
     fillEmail(email) {
-            cy.get('#user')
-                .type(email)
+        cy.get('#user')
+            .type(email)
     },
 
     fillPassword(password) {
