@@ -1,13 +1,22 @@
 {
   "name": "bdd-automation-lab",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Projeto de automação de testes E2E com BDD, Cypress, Gherkin e Cucumber.",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "cypress run",
+    "test:open": "cypress open"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "qa",
+    "bdd",
+    "cypress",
+    "cucumber",
+    "gherkin",
+    "javascript",
+    "test-automation",
+    "ci-cd"
+  ],
+  "author": "Natália Gomes",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {

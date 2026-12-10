@@ -1,8 +1,6 @@
-# language: pt
+Feature: Validar ambiente BDD
 
-Funcionalidade: Validar ambiente BDD
-
-  Cenário: Verificar integração com Cypress
-    Dado que o ambiente está configurado
-    Quando executo um cenário BDD
-    Então a integração deve funcionar
+  Scenario: Verificar integração com Cypress
+    Given the environment is configured
+    When I execute a BDD scenario
+    Then the integration should work
